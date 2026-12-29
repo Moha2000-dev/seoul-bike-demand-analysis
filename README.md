@@ -34,5 +34,4 @@ Choose *Run All*. The notebook starts from the raw file and recreates the clean 
 
 Easwaramoorthy, S. (2020) *Seoul Bike Sharing Demand* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5F62R. Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Acknowledgement
 
