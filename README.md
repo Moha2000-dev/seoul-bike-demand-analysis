@@ -36,4 +36,3 @@ Easwaramoorthy, S. (2020) *Seoul Bike Sharing Demand* [Dataset]. UCI Machine Lea
 
 ## Acknowledgement
 
-Generative AI (Claude, Anthropic) was used to help write the code and text.
