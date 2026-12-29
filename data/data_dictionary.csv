@@ -1,0 +1,14 @@
+variable,type,unit,description
+date,date,YYYY-MM-DD,"Calendar date (key, with hour)"
+hour,integer,0-23,"Hour of day (key, with date)"
+season,category,4 labels,"Winter, Spring, Summer or Autumn (grouping variable)"
+is_holiday,boolean,True/False,Public holiday
+rentals,integer,bikes per hour,Bikes rented in the hour (probability variable)
+temperature,decimal,degrees C,Air temperature (PCA)
+humidity,integer,%,Relative humidity (PCA); 17 values recovered from dew point
+humidity_repaired,boolean,True/False,True where humidity was recovered
+wind_speed,decimal,m/s,Wind speed (PCA)
+visibility,integer,10 m,"Visibility, recorded up to a ceiling of 2000 (PCA)"
+solar_radiation,decimal,MJ/m2,Solar radiation (EDA only)
+rainfall,decimal,mm,Rainfall (EDA only)
+snowfall,decimal,cm,Snowfall (EDA only)
